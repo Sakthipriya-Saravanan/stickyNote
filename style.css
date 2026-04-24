@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: #222;
+    color: white;
+}
+
+.top-bar {
+    background: #333;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls button {
+    margin-left: 10px;
+    background: yellow;
+    border: none;
+    padding: 8px 15px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 15px;
+}
+
+.note-wrapper {
+    position: relative;
+}
+
+.note {
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 8px;
+    resize: none;
+    font-size: 16px;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    transition: 0.2s;
+}
+
+.note:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* Pin button */
+.pin {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: orange;
+    border-radius: 50%;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Delete button (on double click confirmation) */
+.delete {
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Dark mode effect */
+body.dark .note {
+    background: #444 !important;
+    color: white;
+}
